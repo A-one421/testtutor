@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+/* Custom CSS variables and styles */
+:root {
+  --primary-blue: #0e66e1;
+  --secondary-blue: #3e8eff;
+  --background-light: #f7f9fc;
+  --text-dark: #1f2937;
+  --text-light: #6b7280;
+}
+
+/* Custom utility classes */
+.text-primary-blue {
+  color: var(--primary-blue);
+}
+.bg-primary-blue {
+  background-color: var(--primary-blue);
+}
+.text-secondary-blue {
+  color: var(--secondary-blue);
+}
+.bg-secondary-blue {
+  background-color: var(--secondary-blue);
+}
